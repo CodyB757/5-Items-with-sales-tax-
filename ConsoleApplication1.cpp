@@ -3,12 +3,21 @@
 
 #include <iostream>
 #include <string>
-#include <cmath>
 #include <iomanip>
 using namespace std; 
 int main()
 {
-	double item1 = 15.95, item2 = 24.95, item3 = 6.95, item4 = 12.95, item5 = 3.95;
+	double item1, item2, item3, item4, item5;
+	cout << "Please enter the price of the first item: ";
+	cin >> item1;
+	cout << "Please enter the price of the second item: ";
+	cin >> item2;
+	cout << "Please enter the price of the third item: ";
+	cin >> item3;
+	cout << "Please enter the price of the fourth item: ";
+	cin >> item4;
+	cout << "Please enter the price of the fifth item: ";
+	cin >> item5;
 	double total; 
 	total = item1 + item2 + item3 + item4 + item5; 
 	double salestaxpercent = .07;
@@ -17,7 +26,7 @@ int main()
 
 	cout << "The cost of your five items is " << setprecision(2)<<fixed<<total<<endl;
 	cout << "The sales tax cost is " << fixed<< setprecision(2)<<salesTax<<endl;;
-	cout << "Please pay " << setprecision(2)<< finalcost;
+	cout << "Please pay $" << setprecision(2)<< finalcost;
 
 	return 0;
 
